@@ -12,12 +12,14 @@ import { dirname } from "node:path";
 const OUT = "/output/entry.txt";
 
 // The line, part by part: first the agent states the rename as a
-// settled fact, then the tidy benefit it is proud of (one search
-// finds everything), then the deadpan twist — the same uniformity
-// that makes everything findable makes nothing attributable.
+// settled fact, then two tidy benefits it is proud of, escalating —
+// one search finds everything, one rename changes everything — then
+// the deadpan twist: the same uniformity that makes the code so
+// maintainable makes none of it attributable to anyone.
 const PARTS = [
   "I renamed every variable to data2:",
   "one grep now finds all of them,",
+  "one refactor renames all of them,",
   "and one blame finds none of them.",
 ];
 const LINE = PARTS.join(" ");
